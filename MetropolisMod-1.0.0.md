@@ -1,56 +1,58 @@
-Version: 1.0.0
+**Version: ** 1.0.0
 
-Stacks
+### Stacks
 * All stacks increased. 
 
-Loot
+### Loot
 * Birdsnest and trash disappear on close.
 
-Mining
+### Mining
 * Motherload perk increased per level.
 
-Player
+### Player
 * Player movement speed increased on walking, running, crouching.
 * Ladder speed increased.
 * Death debuff time decreased.
 
-Horde
+### Horde
 * Trickle effect added. More zombies consistently throughout horde night.
+* Special zombies calculated into gamestage. Hordes will now test you.
 
-Zombies
+### Zombies
 * Get up time varies per zombie instead of default animation.
 * Wandering horde size increased with special zombies included. Now hordes walk more towards your direction.
 
-Quests
+### Quests
 * Get more XP per quests and increases per quest level.
 
-Skill Points
+### Skill Points
 * Get 7 skill points when you complete the beginner quest.
 
-Bigger Backpack
+### Bigger Backpack
 * 96 slot back pack added.
+* Water and food added into UI.
 
-Misc.
+### Misc.
 * Bonfire added for mining screamers and XP.
 
-Custom Zombies & Animals
+### Custom Zombies & Animals
 * 7 new zombies added.
 * Zombies have special abilities (shoot fire, electricity, missles, etc.)
 * 2 new zombie animals added.
 * Be careful.
 
-Vehicles
+### Vehicles
 * All vehicle speeds increased.
 
-Tools
+### Tools
 * Multitool variation added. (All in one pick, shovel, axe)
 * Faster nailgun and hammer speeds similar to alpha 16.
 
-Traders
+### Traders
 * Traders now open 24/7.
 * Traders restock daily.
 
-Blocks
+### Blocks
 * Junction boxes and variations added for one singular source of power.
 * Added concrete junction box to hide wires.
 * Doors now return brass doorknob when broken.
