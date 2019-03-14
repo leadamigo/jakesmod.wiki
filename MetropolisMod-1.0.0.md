@@ -16,6 +16,11 @@
 ### Loot
 * Refrigerators have accurate loot (3-12 eggs).
 
+### Traders
+* Traders vulnerable to zombie damage.
+* Traders now buy all items.
+* Added spawns to traders. 
+
 ### Issues
 * Fixed birds nest spawning 3rd item. Now spawn only 2 items including feather, cloth, bone, egg.
 * Fixed snow zombies spawning in non-snow areas.
