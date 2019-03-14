@@ -1,3 +1,25 @@
+**Version: ** 1.0.1
+
+### World Generation
+* Surface boulders respawn after 10 days.
+* Cars respawn after 10 days.
+
+### Blocks
+* Forges have 3 smelting spots.
+* Surface boulders give brass.
+
+### Zombies
+* Zombie vultures give more feathers, harder to kill.
+* Zombie vultures attack with full XP.
+* Ferals now you see from further away. (60 blocks to 80).
+
+### Loot
+* Refrigerators have accurate loot (3-12 eggs).
+
+### Issues
+* Fixed birds nest spawning 3rd item. Now spawn only 2 items including feather, cloth, bone, egg.
+* Fixed snow zombies spawning in non-snow areas.
+
 **Version: ** 1.0.0
 
 ### Stacks
