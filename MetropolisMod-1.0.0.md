@@ -12,6 +12,7 @@
 * Zombie vultures give more feathers, harder to kill.
 * Zombie vultures attack with full XP.
 * Ferals now you see from further away. (60 blocks to 80).
+* Updated localization to match Special zombies.
 
 ### Loot
 * Refrigerators have accurate loot (3-12 eggs).
