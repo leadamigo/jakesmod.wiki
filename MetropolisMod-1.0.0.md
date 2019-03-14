@@ -1,4 +1,4 @@
-**Version: ** 1.0.1
+# **Version: ** 1.0.1
 
 ### World Generation
 * Surface boulders respawn after 10 days.
@@ -20,7 +20,7 @@
 * Fixed birds nest spawning 3rd item. Now spawn only 2 items including feather, cloth, bone, egg.
 * Fixed snow zombies spawning in non-snow areas.
 
-**Version: ** 1.0.0
+# **Version: ** 1.0.0
 
 ### Stacks
 * All stacks increased. 
