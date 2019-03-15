@@ -2,7 +2,7 @@
 
 This mod focuses on combat first and foremost. Hordes and zombies you encounter will be your biggest threat. There are unique zombies that will challenge your survival skills and your base. This mod is aimed to bring back the fear of your base surviving or yourself surviving.
 
-# **Version: ** 1.0.1
+## **Version: ** 1.0.1
 
 ### World Generation
 * Surface boulders respawn after 10 days.
@@ -30,7 +30,7 @@ This mod focuses on combat first and foremost. Hordes and zombies you encounter 
 * Fixed birds nest spawning 3rd item. Now spawn only 2 items including feather, cloth, bone, egg.
 * Fixed snow zombies spawning in non-snow areas.
 
-# **Version: ** 1.0.0
+## **Version: ** 1.0.0
 
 ### Stacks
 * All stacks increased. 
