@@ -1,6 +1,10 @@
 # About Metropolis Mod
 
-This mod focuses on combat first and foremost. Hordes and zombies you encounter will be your biggest threat. There are unique zombies that will challenge your survival skills and your base. This mod is aimed to bring back the fear of your base surviving or yourself surviving.
+This mod focuses on combat first and foremost. 
+
+Hordes and zombies you encounter will be your biggest threat. 
+
+There are unique zombies that will challenge your survival skills and your base. This mod is aimed to bring back the fear of your base surviving or yourself surviving.
 
 ## **Version: ** 1.0.1
 
