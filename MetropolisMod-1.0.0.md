@@ -1,3 +1,7 @@
+# About Metropolis Mod
+
+This mod focuses on combat first and foremost. Zombies you encounter and hordes will be your biggest threat. There are unique zombies that will challenge your survival skills and your base. This mod is aimed to bring back the fear of your base surviving or yourself surviving.
+
 # **Version: ** 1.0.1
 
 ### World Generation
